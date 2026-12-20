@@ -1,0 +1,1 @@
+document.getElementById('contactForm').addEventListener('submit',function(e){e.preventDefault();document.getElementById('formNote').textContent='Thank you! Your demo enquiry was submitted in this browser.';this.reset();});
